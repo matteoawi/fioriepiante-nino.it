@@ -1078,8 +1078,8 @@
 }
 </script>
 
-<meta name="site-version" content="1.3.6"><style>
-  .fiori-tiktok {
+<meta name="site-version" content="1.3.7"><style>
+.fiori-tiktok {
     --fiori-tiktok-reserve: 458px;
     display: block;
     width: min(var(--max, 1336px), calc(100% - 24px));
@@ -1157,20 +1157,35 @@
   .fiori-tiktok__action:hover { background: #ff6382; color: #190910; }
   .fiori-tiktok__action:focus-visible { outline: 2px solid #25f4ee; outline-offset: 4px; }
   .fiori-tiktok__status { width: 100%; margin: 0; color: #e2dce0; font-size: .85rem; line-height: 1.35; }
-  .fiori-tiktok__status:empty, .fiori-tiktok__feed:empty { display: none; }
+  .fiori-tiktok__status:empty, .fiori-tiktok__feed, .fiori-tiktok__retry[hidden] { display: none; }
+  .fiori-tiktok__retry { min-height: 44px; padding: 8px 12px; border: 1px solid #aaa; border-radius: 6px; background: transparent; color: #fff; font: inherit; cursor: pointer; }
+  .fiori-tiktok__retry:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
   .fiori-tiktok:is([data-embed-state="queued"], [data-embed-state="loading"], [data-embed-state="ready"]) .fiori-tiktok__feed {
     display: grid;
     align-content: start;
     justify-items: center;
     background: #fff;
+    min-height: var(--fiori-tiktok-reserve);
   }
   .fiori-tiktok:is([data-embed-state="queued"], [data-embed-state="loading"]) .fiori-tiktok__feed {
     min-height: var(--fiori-tiktok-reserve);
   }
   .fiori-tiktok__feed {
+    position: relative;
     min-width: 0;
     overflow: hidden;
   }
+  .fiori-tiktok__embed { width: 100%; }
+  .fiori-tiktok__skeleton { position: absolute; inset: 20px; display: grid; grid-template-rows: 48px 1fr; gap: 24px; padding-bottom: 20px; animation: fiori-tiktok-pulse 1.6s ease-in-out infinite alternate; }
+  .fiori-tiktok__placeholder-profile { display: flex; align-items: center; gap: 14px; }
+  .fiori-tiktok__placeholder-profile span:first-child { width: 48px; height: 48px; border-radius: 50%; background: #e8e6e3; }
+  .fiori-tiktok__placeholder-profile span:last-child { width: 36%; height: 14px; background: #e8e6e3; }
+  .fiori-tiktok__placeholder-videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .fiori-tiktok__placeholder-videos span { border-radius: 4px; background: #e8e6e3; }
+  .fiori-tiktok[data-embed-state="ready"] .fiori-tiktok__skeleton { display: none; }
+  .fiori-tiktok:not([data-embed-state="ready"]) .fiori-tiktok__embed { visibility: hidden; }
+  @keyframes fiori-tiktok-pulse { from { opacity: .55; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .fiori-tiktok__skeleton { animation: none; } }
   .fiori-tiktok__feed .tiktok-embed {
     box-sizing: border-box;
     width: 100%;
@@ -1220,6 +1235,7 @@
           <a class="active" href="#pagamenti"><svg class="menuIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h13A2.5 2.5 0 0 1 21 7.5v9A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5v-9Z" stroke="currentColor" stroke-width="2"/><path d="M3 9h18" stroke="currentColor" stroke-width="2"/><path d="M7 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Pagamento</a>
           <a href="#sedi"><svg class="menuIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-4.5 7-12a7 7 0 1 0-14 0c0 7.5 7 12 7 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" stroke="currentColor" stroke-width="2"/></svg>Sedi</a>
           <a href="#contatti"><svg class="menuIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 3.11 5.18 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.72c.12.86.32 1.7.59 2.5a2 2 0 0 1-.45 2.11L9.09 10.91a16 16 0 0 0 4 4l1.58-1.15a2 2 0 0 1 2.11-.45c.8.27 1.64.47 2.5.59A2 2 0 0 1 22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Contatti</a>
+          <a href="https://www.tiktok.com/@fiori.italia" target="_blank" rel="noopener external"><img src="./assets/tiktok-icon.png" width="20" height="20" alt="" decoding="async"> TikTok</a>
         </nav>
 
         <div class="navactions">
@@ -1271,6 +1287,7 @@
             WhatsApp
           </a>
 
+          <a class="btn" href="https://www.tiktok.com/@fiori.italia" target="_blank" rel="noopener external" data-close><img src="./assets/tiktok-icon.png" width="20" height="20" alt="" decoding="async" loading="lazy"> TikTok</a>
           <a class="btn brand deliveroo js-platform" href="#" data-platform="deliveroo" style="width:100%; justify-content:center; margin-top:10px;">
             <img class="logo" src="./immagini-home/Logo-deliveroo-.jpg" alt="Deliveroo" />
             Deliveroo
@@ -1347,6 +1364,7 @@
               </div>
 
               <div class="miniRow miniActions">
+                <a class="miniBtn" href="https://www.tiktok.com/@fiori.italia" target="_blank" rel="noopener external"><img src="./assets/tiktok-icon.png" width="20" height="20" alt="" decoding="async"> TikTok</a>
                 <a class="miniBtn miniBtnCall" href="tel:+393394324010" aria-label="Chiama Nino"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5l3 3c.6.6.6 1.6 0 2.2l-1.2 1.2c1.2 2.2 3.1 4.1 5.3 5.3l1.2-1.2c.6-.6 1.6-.6 2.2 0l3 3c.6.6.6 1.6 0 2.2l-1.4 1.4c-.6.6-1.5.9-2.3.8-8.2-1-14.7-7.5-15.7-15.7-.1-.8.2-1.7.8-2.3L4.3 3.5c.6-.6 1.6-.6 2.2 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Chiama Nino</span></a>
                 <a class="miniBtn miniBtnPay" href="#pagamenti" aria-label="Come pagare"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 9h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Come pagare</span></a>
               </div>
@@ -1584,29 +1602,36 @@
 
     <!-- Sedi -->
     <fiori-tiktok class="fiori-tiktok" role="region" aria-labelledby="FioriTikTokHeading-nino">
-      <div class="fiori-tiktok__card">
-        <div class="fiori-tiktok__header">
-          <div class="fiori-tiktok__identity">
-            <img src="./assets/tiktok-icon.png" width="46" height="46" loading="lazy" decoding="async" alt="">
-            <span>@fiori.italia</span>
-          </div>
-          <h2 id="FioriTikTokHeading-nino">Dal nostro banco fiori</h2>
-          <a class="fiori-tiktok__action" href="https://www.tiktok.com/@fiori.italia" target="_blank" rel="noopener external">
-            Segui su TikTok
-            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-          <p class="fiori-tiktok__status" role="status"></p>
-        </div>
-        <div class="fiori-tiktok__feed" aria-label="Video TikTok di Fiori Italia"></div>
+  <div class="fiori-tiktok__card">
+    <div class="fiori-tiktok__header">
+      <div class="fiori-tiktok__identity">
+        <img src="./assets/tiktok-icon.png" width="46" height="46" loading="lazy" decoding="async" alt="">
+        <span>@fiori.italia</span>
       </div>
-      <template>
-        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fiori.italia" data-unique-id="fiori.italia" data-embed-type="creator" data-embed-from="oembed">
-          <section><a href="https://www.tiktok.com/@fiori.italia">@fiori.italia</a></section>
-        </blockquote>
-      </template>
-    </fiori-tiktok>
+      <h2 id="FioriTikTokHeading-nino">Dal nostro banco fiori</h2>
+      <a class="fiori-tiktok__action" href="https://www.tiktok.com/@fiori.italia" target="_blank" rel="noopener external">
+        Segui su TikTok
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 15 15 5M6 5h9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <button class="fiori-tiktok__retry" type="button" hidden>Riprova i video</button>
+      <p class="fiori-tiktok__status" role="status"></p>
+    </div>
+    <div class="fiori-tiktok__feed" aria-label="Video TikTok di Fiori Italia">
+      <div class="fiori-tiktok__skeleton" aria-hidden="true">
+        <div class="fiori-tiktok__placeholder-profile"><span></span><span></span></div>
+        <div class="fiori-tiktok__placeholder-videos"><span></span><span></span><span></span></div>
+      </div>
+      <div class="fiori-tiktok__embed"></div>
+    </div>
+  </div>
+  <template>
+    <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fiori.italia" data-unique-id="fiori.italia" data-embed-type="creator" data-embed-from="oembed">
+      <section><a href="https://www.tiktok.com/@fiori.italia" target="_blank" rel="noopener external">@fiori.italia</a></section>
+    </blockquote>
+  </template>
+</fiori-tiktok>
 
     <section id="sedi" aria-labelledby="sedi-title">
       <div class="container">
@@ -1988,6 +2013,6 @@
     };
   </script>
   <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
-  <script src="./assets/tiktok.js" defer></script>
+  <script src="./assets/tiktok.js?v=1.3.7" defer></script>
 </body>
 </html>

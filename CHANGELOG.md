@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.7 — 2026-11-27
+
+- Pulsante TikTok anche in apertura e nel menu.
+- Video preparati in background dopo i contenuti principali, senza attendere lo scorrimento fino alla sezione.
+- Skeleton durante il caricamento, caricamento su richiesta con risparmio dati e pulsante per riprovare se TikTok non risponde.
+
+
 ## 1.3.6 — 2026-11-18
 
 - Rinnovata la sezione «Vieni a trovarci» con immagini del catalogo, indirizzi più chiari e indicazioni per le tre sedi.

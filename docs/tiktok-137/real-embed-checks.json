@@ -1,0 +1,408 @@
+[
+  {
+    "name": "nino",
+    "state": "ready",
+    "scroll": 0,
+    "top": 8405.78125,
+    "requests": [
+      {
+        "url": "https://www.tiktok.com/embed.js",
+        "start": 793,
+        "duration": 277
+      },
+      {
+        "url": "https://www.tiktok.com/embed/@fiori.italia",
+        "start": 1108,
+        "duration": 1144
+      }
+    ],
+    "links": [
+      {
+        "text": "🌸 Esplora il Catalogo",
+        "href": "http://127.0.0.1:8767/#galleria",
+        "height": 47
+      },
+      {
+        "text": "Ordina su WhatsApp",
+        "href": "https://wa.me/message/JDH7MM6C6VC7J1",
+        "height": 56
+      },
+      {
+        "text": "Deliveroo",
+        "href": "http://127.0.0.1:8767/#",
+        "height": 56
+      },
+      {
+        "text": "JustEat",
+        "href": "http://127.0.0.1:8767/#",
+        "height": 56
+      },
+      {
+        "text": "TikTok",
+        "href": "https://www.tiktok.com/@fiori.italia",
+        "height": 46
+      },
+      {
+        "text": "Chiama Nino",
+        "href": "tel:+393394324010",
+        "height": 45
+      },
+      {
+        "text": "Come pagare",
+        "href": "http://127.0.0.1:8767/#pagamenti",
+        "height": 45
+      },
+      {
+        "text": "Segui su TikTok",
+        "href": "https://www.tiktok.com/@fiori.italia",
+        "height": 44
+      }
+    ],
+    "embedLinks": [
+      {
+        "text": "",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "fiori.italia",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "2",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "13",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "326",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "Consegnamo a Roma dal 1995 ❤️... Mostra di più",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "990",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7711318115983936800"
+      },
+      {
+        "text": "1683",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7709855296688049440"
+      },
+      {
+        "text": "743",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7708720261285039392"
+      },
+      {
+        "text": "759",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7707615587706440992"
+      },
+      {
+        "text": "926",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7705010808434036001"
+      },
+      {
+        "text": "892",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7703910738544430368"
+      },
+      {
+        "text": "836",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7703164159797497120"
+      },
+      {
+        "text": "747",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7700540520266730785"
+      },
+      {
+        "text": "749",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7699044351422287137"
+      },
+      {
+        "text": "1204",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7697970562332658977"
+      },
+      {
+        "text": "Mostra di più",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "Informativa sulla privacy",
+        "href": "https://www.tiktok.com/legal/privacy-policy"
+      },
+      {
+        "text": "Apri TikTok",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      }
+    ],
+    "sizes": [
+      {
+        "width": 320,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "TikTok",
+            "height": 46
+          },
+          {
+            "text": "Chiama Nino",
+            "height": 45
+          },
+          {
+            "text": "Come pagare",
+            "height": 45
+          }
+        ]
+      },
+      {
+        "width": 390,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "TikTok",
+            "height": 46
+          },
+          {
+            "text": "Chiama Nino",
+            "height": 45
+          },
+          {
+            "text": "Come pagare",
+            "height": 45
+          }
+        ]
+      },
+      {
+        "width": 768,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "TikTok",
+            "height": 46
+          },
+          {
+            "text": "Chiama Nino",
+            "height": 45
+          },
+          {
+            "text": "Come pagare",
+            "height": 45
+          }
+        ]
+      },
+      {
+        "width": 1440,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "TikTok",
+            "height": 46
+          },
+          {
+            "text": "Chiama Nino",
+            "height": 45
+          },
+          {
+            "text": "Come pagare",
+            "height": 45
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "name": "shopify",
+    "state": "ready",
+    "scroll": 0,
+    "top": 3838.421875,
+    "requests": [
+      {
+        "url": "https://www.tiktok.com/embed.js",
+        "start": 4166,
+        "duration": 255
+      },
+      {
+        "url": "https://www.tiktok.com/embed/@fiori.italia",
+        "start": 4469,
+        "duration": 1157
+      }
+    ],
+    "links": [
+      {
+        "text": "Scegli i fiori",
+        "href": "https://fiori-italia.it/collections/all",
+        "height": 52
+      },
+      {
+        "text": "I nostri negozi",
+        "href": "https://fiori-italia.it/#punti-vendita",
+        "height": 48
+      },
+      {
+        "text": "TikTok",
+        "href": "https://www.tiktok.com/@fiori.italia",
+        "height": 48
+      },
+      {
+        "text": "Segui su TikTok",
+        "href": "https://www.tiktok.com/@fiori.italia",
+        "height": 44
+      }
+    ],
+    "embedLinks": [
+      {
+        "text": "",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "fiori.italia",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "2",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "13",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "326",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "Consegnamo a Roma dal 1995 ❤️... Mostra di più",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "990",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7711318115983936800"
+      },
+      {
+        "text": "1683",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7709855296688049440"
+      },
+      {
+        "text": "743",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7708720261285039392"
+      },
+      {
+        "text": "759",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7707615587706440992"
+      },
+      {
+        "text": "926",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7705010808434036001"
+      },
+      {
+        "text": "892",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7703910738544430368"
+      },
+      {
+        "text": "836",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7703164159797497120"
+      },
+      {
+        "text": "747",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7700540520266730785"
+      },
+      {
+        "text": "749",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7699044351422287137"
+      },
+      {
+        "text": "1204",
+        "href": "https://www.tiktok.com/@fiori.italia/video/7697970562332658977"
+      },
+      {
+        "text": "Mostra di più",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      },
+      {
+        "text": "Informativa sulla privacy",
+        "href": "https://www.tiktok.com/legal/privacy-policy"
+      },
+      {
+        "text": "Apri TikTok",
+        "href": "https://www.tiktok.com/@fiori.italia"
+      }
+    ],
+    "sizes": [
+      {
+        "width": 320,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "Scegli i fiori",
+            "height": 52
+          },
+          {
+            "text": "I nostri negozi",
+            "height": 48
+          },
+          {
+            "text": "TikTok",
+            "height": 48
+          }
+        ]
+      },
+      {
+        "width": 390,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "Scegli i fiori",
+            "height": 52
+          },
+          {
+            "text": "I nostri negozi",
+            "height": 48
+          },
+          {
+            "text": "TikTok",
+            "height": 48
+          }
+        ]
+      },
+      {
+        "width": 768,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "Scegli i fiori",
+            "height": 52
+          },
+          {
+            "text": "I nostri negozi",
+            "height": 48
+          },
+          {
+            "text": "TikTok",
+            "height": 48
+          }
+        ]
+      },
+      {
+        "width": 1440,
+        "overflow": false,
+        "heroLinks": [
+          {
+            "text": "Scegli i fiori",
+            "height": 52
+          },
+          {
+            "text": "I nostri negozi",
+            "height": 48
+          },
+          {
+            "text": "TikTok",
+            "height": 48
+          }
+        ]
+      }
+    ],
+    "errors": []
+  }
+]

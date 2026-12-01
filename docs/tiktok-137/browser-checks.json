@@ -1,0 +1,13 @@
+{
+  "passed": 8,
+  "checks": [
+    "320px: background load before scroll, skeleton until iframe loaded, profile/video links, no overflow",
+    "390px: background load before scroll, skeleton until iframe loaded, profile/video links, no overflow",
+    "768px: background load before scroll, skeleton until iframe loaded, profile/video links, no overflow",
+    "1440px: background load before scroll, skeleton until iframe loaded, profile/video links, no overflow",
+    "Consent: zero vendor requests when denied; grant loads, revoke removes iframe and preserves profile link",
+    "slow: usable load/retry control; no duplicate embed",
+    "failOnce: usable load/retry control; no duplicate embed",
+    "noObserver: usable load/retry control; no duplicate embed"
+  ]
+}
