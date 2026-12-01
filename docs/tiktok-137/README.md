@@ -16,3 +16,7 @@ git push origin HEAD:main
 ```
 
 Il sito pubblico deve riportare `site-version` 1.3.7 e caricare `assets/tiktok.js?v=1.3.7`. Controllare il risultato su https://fioriepiante-nino.it/ dopo il completamento di GitHub Pages.
+
+## Pubblicazione verificata il 1 dicembre 2026
+
+Commit `51f571523b708f9db8b0d6a32e3a727ad7947e55`, integrato su `main` senza force push dopo fetch/merge. [GitHub Pages](https://github.com/matteoawi/fioriepiante-nino.it/actions/runs/46761423916) completato con successo. Verifica pubblica HTTP 200: versione 1.3.7, controller aggiornato e logica di caricamento anticipato, iframe pronto e retry presenti. Account GitHub distinto da quello del monorepo Shopify.
