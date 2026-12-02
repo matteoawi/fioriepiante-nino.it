@@ -39,3 +39,5 @@ pass the early-load test with a pending image and all four viewport checks.
 All three new WebPs load at their responsive sizes, map links are preserved
 and no footer top-link or horizontal overflow remains. Live reports and
 desktop/mobile screenshots are saved in [release-138](release-138/).
+The real TikTok embed also reaches ready before scrolling, with ten correct
+video links, zero page errors and no overflow at 320/390/768/1440px.
