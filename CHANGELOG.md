@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.9 — 2026-12-02
+
+- Immagini delle sedi più piccole, con chioschi interamente visibili.
+- Schede compatte su mobile, con miniature accanto agli indirizzi.
+
 ## 1.3.8 — 2026-12-02
 
 - TikTok si prepara appena il documento è pronto, senza aspettare immagini e widget esterni.
