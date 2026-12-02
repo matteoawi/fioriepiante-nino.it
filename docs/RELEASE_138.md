@@ -30,3 +30,12 @@ git merge origin/main --no-edit --no-stat
 node --check assets/tiktok.js
 git push origin HEAD:main
 ```
+
+## Public verification
+
+Published from shared `main` commit `f162936fa008cdf3b9a46ee2aa5a8479ae67bbc8`.
+The public domain returns HTTP 200 and version 1.3.8. Fresh browser sessions
+pass the early-load test with a pending image and all four viewport checks.
+All three new WebPs load at their responsive sizes, map links are preserved
+and no footer top-link or horizontal overflow remains. Live reports and
+desktop/mobile screenshots are saved in [release-138](release-138/).
