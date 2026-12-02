@@ -1,0 +1,143 @@
+{
+  "url": "http://127.0.0.1:4187/",
+  "checkedAt": "2026-12-02T00:04:40.930Z",
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "locations": [
+        {
+          "href": "https://maps.app.goo.gl/3Nrreo1iZU4GfKc77",
+          "title": "Via Chiana 4",
+          "source": "http://127.0.0.1:4187/assets/chiosco-chiana-960.webp",
+          "width": 960,
+          "height": 640,
+          "ratio": 1.5000307862816329,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/mMeSqHSYEeXbsx6a9",
+          "title": "Piazza Santiago del Cile",
+          "source": "http://127.0.0.1:4187/assets/chiosco-santiago-960.webp",
+          "width": 960,
+          "height": 640,
+          "ratio": 1.5,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/gL9RTUafrTYkaxkHA",
+          "title": "Viale Maresciallo Pilsudski 138",
+          "source": "http://127.0.0.1:4187/assets/chiosco-pilsudski-960.webp",
+          "width": 960,
+          "height": 640,
+          "ratio": 1.5000307862816329,
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "locations": [
+        {
+          "href": "https://maps.app.goo.gl/3Nrreo1iZU4GfKc77",
+          "title": "Via Chiana 4",
+          "source": "http://127.0.0.1:4187/assets/chiosco-chiana-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.5,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/mMeSqHSYEeXbsx6a9",
+          "title": "Piazza Santiago del Cile",
+          "source": "http://127.0.0.1:4187/assets/chiosco-santiago-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.5,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/gL9RTUafrTYkaxkHA",
+          "title": "Viale Maresciallo Pilsudski 138",
+          "source": "http://127.0.0.1:4187/assets/chiosco-pilsudski-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.5,
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locations": [
+        {
+          "href": "https://maps.app.goo.gl/3Nrreo1iZU4GfKc77",
+          "title": "Via Chiana 4",
+          "source": "http://127.0.0.1:4187/assets/chiosco-chiana-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.500064391500322,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/mMeSqHSYEeXbsx6a9",
+          "title": "Piazza Santiago del Cile",
+          "source": "http://127.0.0.1:4187/assets/chiosco-santiago-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.500064391500322,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/gL9RTUafrTYkaxkHA",
+          "title": "Viale Maresciallo Pilsudski 138",
+          "source": "http://127.0.0.1:4187/assets/chiosco-pilsudski-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.500064391500322,
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "locations": [
+        {
+          "href": "https://maps.app.goo.gl/3Nrreo1iZU4GfKc77",
+          "title": "Via Chiana 4",
+          "source": "http://127.0.0.1:4187/assets/chiosco-chiana-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.5,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/mMeSqHSYEeXbsx6a9",
+          "title": "Piazza Santiago del Cile",
+          "source": "http://127.0.0.1:4187/assets/chiosco-santiago-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.5,
+          "inside": true
+        },
+        {
+          "href": "https://maps.app.goo.gl/gL9RTUafrTYkaxkHA",
+          "title": "Viale Maresciallo Pilsudski 138",
+          "source": "http://127.0.0.1:4187/assets/chiosco-pilsudski-640.webp",
+          "width": 640,
+          "height": 427,
+          "ratio": 1.5,
+          "inside": true
+        }
+      ]
+    }
+  ],
+  "earlyLoad": {
+    "state": "interactive",
+    "scroll": 0,
+    "time": 2204.2000000476837
+  }
+}

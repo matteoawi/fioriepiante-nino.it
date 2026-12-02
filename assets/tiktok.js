@@ -53,16 +53,14 @@
         }, { rootMargin: '1000px 0px' });
         this.proximity.observe(this);
       }
-      // Start after the main page loads, even if the visitor has not scrolled here.
-      if (document.readyState === 'complete') this.onPageLoad();
-      else window.addEventListener('load', this.onPageLoad, { once: true });
+      // Start once the document is ready; slow images and external widgets
+      // must not postpone TikTok until the window load event.
+      if (document.readyState !== 'loading') this.onContentReady();
+      else document.addEventListener('DOMContentLoaded', this.onContentReady, { once: true });
     };
 
-    onPageLoad = () => {
-      this.delay = setTimeout(() => {
-        if ('requestIdleCallback' in window) this.idle = requestIdleCallback(() => this.loadEmbed(), { timeout: 1500 });
-        else this.loadEmbed();
-      }, 250);
+    onContentReady = () => {
+      this.delay = setTimeout(() => this.loadEmbed(), 100);
     };
 
     onRetry = () => {
@@ -72,10 +70,8 @@
 
     cancelQueue() {
       this.proximity?.disconnect();
-      window.removeEventListener('load', this.onPageLoad);
+      document.removeEventListener('DOMContentLoaded', this.onContentReady);
       clearTimeout(this.delay);
-      if (this.idle !== undefined) window.cancelIdleCallback?.(this.idle);
-      this.idle = undefined;
     }
 
     loadEmbed() {

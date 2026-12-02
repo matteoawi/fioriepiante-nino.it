@@ -757,7 +757,7 @@
       box-shadow: var(--shadow-card);
       text-decoration: none;
     }
-    .locMedia{ position: relative; aspect-ratio: 2.3; background: var(--pink-3); }
+    .locMedia{ display: block; position: relative; aspect-ratio: 1.5; background: var(--pink-3); }
     .locMedia img{ position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
     .locBody{
       display: flex;
@@ -794,8 +794,7 @@
     .loc:focus-visible{ outline: 2px solid #8a2354; outline-offset: 3px; }
     @media (max-width: 820px){
       .locGrid{ grid-template-columns: 1fr; gap: 12px; }
-      .loc{ display: grid; grid-template-columns: clamp(76px, 25vw, 192px) minmax(0, 1fr); }
-      .locMedia{ aspect-ratio: auto; }
+      .loc{ display: flex; }
       .locBody{ padding: 13px 14px; }
     }
 
@@ -1078,7 +1077,10 @@
 }
 </script>
 
-<meta name="site-version" content="1.3.7"><style>
+<meta name="site-version" content="1.3.8"><style>
+.siteUpdates { margin-top: 16px; font-size: 12px; color: var(--muted); }
+.siteUpdates summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; }
+.siteUpdates summary:focus-visible { outline: 2px solid #8a2354; outline-offset: 3px; border-radius: 6px; }
 .fiori-tiktok {
     --fiori-tiktok-reserve: 458px;
     display: block;
@@ -1644,7 +1646,7 @@
 
         <div class="locGrid">
           <a class="loc" id="sede-chiana" href="https://maps.app.goo.gl/3Nrreo1iZU4GfKc77" target="_blank" rel="noopener nofollow" aria-labelledby="sede-chiana-title sede-chiana-action">
-            <picture class="locMedia"><source media="(max-width: 820px)" srcset="./assets/sedi-chiana-mobile.webp" width="336" height="448"><img src="./assets/sedi-chiana.webp" alt="" width="720" height="313" loading="lazy" decoding="async"></picture>
+            <picture class="locMedia"><source media="(max-width: 820px)" srcset="./assets/chiosco-chiana-640.webp" width="640" height="427"><img src="./assets/chiosco-chiana-960.webp" alt="Illustrazione di un chiosco di fiori in ferro verde" width="960" height="640" loading="lazy" decoding="async"></picture>
             <div class="locBody">
               <span class="locDistrict">Trieste</span>
               <h3 id="sede-chiana-title">Via Chiana 4</h3>
@@ -1656,7 +1658,7 @@
             </div>
           </a>
           <a class="loc" id="sede-santiago" href="https://maps.app.goo.gl/mMeSqHSYEeXbsx6a9" target="_blank" rel="noopener nofollow" aria-labelledby="sede-santiago-title sede-santiago-action">
-            <picture class="locMedia"><source media="(max-width: 820px)" srcset="./assets/sedi-santiago-mobile.webp" width="336" height="448"><img src="./assets/sedi-santiago.webp" alt="" width="720" height="313" loading="lazy" decoding="async"></picture>
+            <picture class="locMedia"><source media="(max-width: 820px)" srcset="./assets/chiosco-santiago-640.webp" width="640" height="427"><img src="./assets/chiosco-santiago-960.webp" alt="Illustrazione di un chiosco floreale con tenda color crema" width="960" height="640" loading="lazy" decoding="async"></picture>
             <div class="locBody">
               <span class="locDistrict">Parioli</span>
               <h3 id="sede-santiago-title">Piazza Santiago del Cile</h3>
@@ -1668,7 +1670,7 @@
             </div>
           </a>
           <a class="loc" id="sede-pilsudski" href="https://maps.app.goo.gl/gL9RTUafrTYkaxkHA" target="_blank" rel="noopener nofollow" aria-labelledby="sede-pilsudski-title sede-pilsudski-action">
-            <picture class="locMedia"><source media="(max-width: 820px)" srcset="./assets/sedi-pilsudski-mobile.webp" width="336" height="448"><img src="./assets/sedi-pilsudski.webp" alt="" width="720" height="313" loading="lazy" decoding="async"></picture>
+            <picture class="locMedia"><source media="(max-width: 820px)" srcset="./assets/chiosco-pilsudski-640.webp" width="640" height="427"><img src="./assets/chiosco-pilsudski-960.webp" alt="Illustrazione di un chiosco di fiori con tetto in rame" width="960" height="640" loading="lazy" decoding="async"></picture>
             <div class="locBody">
               <span class="locDistrict">Parioli</span>
               <h3 id="sede-pilsudski-title">Viale Maresciallo Pilsudski 138</h3>
@@ -1748,11 +1750,13 @@
             <b>🌸 Fiori e Piante di Nino — Roma</b><br/>
             Consegne a Roma · Con fattura elettronica · Tel: <a href="tel:+393394324010">+39 339 432 4010</a>
           </div>
-          <div>
-            <a class="btn" href="#top">Torna su ↑</a>
-          </div>
         </div>
 
+        <details class="siteUpdates">
+          <summary>Aggiornamenti del sito · 1.3.8</summary>
+          <p>TikTok parte prima. Nuove illustrazioni per le tre sedi. Rimosso «Torna su» dal footer.</p>
+          <a href="./CHANGELOG.md">Tutti gli aggiornamenti</a>
+        </details>
 </div>
     </footer>
   </main>
@@ -2013,6 +2017,6 @@
     };
   </script>
   <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
-  <script src="./assets/tiktok.js?v=1.3.7" defer></script>
+  <script src="./assets/tiktok.js?v=1.3.8" defer></script>
 </body>
 </html>

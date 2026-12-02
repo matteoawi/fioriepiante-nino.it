@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.8 — 2026-12-02
+
+- TikTok si prepara appena il documento è pronto, senza aspettare immagini e widget esterni.
+- Tre nuove illustrazioni semirealistiche di chioschi floreali per le sedi, in WebP responsive.
+- Rimosso il pulsante «Torna su» dal footer.
+
 ## 1.3.7 — 2026-11-27
 
 - Pulsante TikTok anche in apertura e nel menu.
